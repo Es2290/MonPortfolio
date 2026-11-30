@@ -24,7 +24,7 @@
       <li><a href="#projects">Projets</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="mailto:votre@email.com" class="nav-cta">Me contacter</a>
+    <a href="mailto:davidbocossa23@gmail.com" class="nav-cta">Me contacter</a>
   </nav>
 
   <!-- ══ HERO ══ -->
@@ -42,7 +42,7 @@
       David<br><span>BOCOSSA</span>
     </div>
     <div class="hero-img">
-      <img src="img/Dav.png" alt="" width="200px" height="200px">
+      <img src="img/Dav.png" alt="Portrait de David Bocossa">
     </div>
     <div class="hero-bottom">
       <p class="hero-desc">
@@ -405,7 +405,7 @@
             <span class="contact-info-arrow">↗</span>
           </a>
 
-          <a href="https://linkedin.com/in/david-bocossa-b698b2353" class="contact-info-item" target="_blank">
+          <a href="https://linkedin.com/in/david-bocossa-b698b2353" class="contact-info-item" target="_blank" rel="noopener noreferrer">
             <div class="contact-info-icon">in</div>
             <div class="contact-info-text">
               <div class="contact-info-label">LinkedIn</div>
@@ -414,7 +414,7 @@
             <span class="contact-info-arrow">↗</span>
           </a>
 
-          <a href="https://github.com/Es2290" class="contact-info-item" target="_blank">
+          <a href="https://github.com/Es2290" class="contact-info-item" target="_blank" rel="noopener noreferrer">
             <div class="contact-info-icon">&lt;/&gt;</div>
             <div class="contact-info-text">
               <div class="contact-info-label">GitHub</div>
@@ -428,7 +428,7 @@
 
       <!-- ── Colonne droite : Formulaire ── -->
       <div class="contact-right fade-up">
-        <form class="contact-form" id="contactForm" onsubmit="handleContactForm(event)" novalidate>
+        <form class="contact-form" id="contactForm" onsubmit="handleContactForm(event)">
 
           <div class="form-row">
             <div class="form-group">
@@ -456,9 +456,9 @@
             <span class="form-submit-icon">→</span>
           </button>
 
-          <div class="form-success" id="formSuccess">
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
             <span class="form-success-icon">✓</span>
-            Message envoyé — Je vous répondrai sous 48h !
+            <span class="form-success-text"></span>
           </div>
 
         </form>
@@ -472,7 +472,7 @@
     <p>© 2025 — David BOCOSSA. Tous droits réservés.</p>
     <p>Conçu & développé par Dav Bks.</p>
   </footer>
-  <script src="Index.JS" defer></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
