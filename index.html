@@ -4,9 +4,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio — Dav Bks</title>
-  <link rel="stylesheet" href="style.css">
+  <title>David Bocossa — Portfolio | Informatique industrielle, embarqué & web</title>
+  <meta name="description" content="Portfolio de David Bocossa (Dav Bks), étudiant en Informatique Industrielle & Maintenance à l'UCAO-UUC (Cotonou). Systèmes embarqués, IoT, automatisme, robotique, développement web et fintech Bitcoin.">
+  <meta name="author" content="David Bocossa">
+  <meta name="theme-color" content="#0d0d0d">
 
+  <!-- Aperçu du lien (WhatsApp, LinkedIn, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="David Bocossa — Portfolio">
+  <meta property="og:description" content="Informatique industrielle, systèmes embarqués, IoT, web et fintech Bitcoin. Lauréat du hackathon Bitcoin MasterMinds 2026.">
+  <meta property="og:url" content="https://es2290.github.io/MonPortfolio/">
+  <meta property="og:image" content="https://es2290.github.io/MonPortfolio/img/dav.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='40' fill='%23c8f135'%3ED%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -18,13 +35,17 @@
   <!-- NAV -->
   <nav>
     <a href="#hero" class="nav-logo">Dav Bks.</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="navLinks">
       <li><a href="#about">Parcours</a></li>
       <li><a href="#skills">Compétences</a></li>
       <li><a href="#projects">Projets</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="mailto:davidbocossa23@gmail.com" class="nav-cta">Me contacter</a>
+    <a href="#contact" class="nav-cta">Me contacter</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"
+      aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 
   <!-- ══ HERO ══ -->
@@ -42,12 +63,12 @@
       David<br><span>BOCOSSA</span>
     </div>
     <div class="hero-img">
-      <img src="img/Dav.png" alt="Portrait de David Bocossa">
+      <img src="img/dav.webp" alt="Portrait de David Bocossa" width="840" height="1120" fetchpriority="high">
     </div>
     <div class="hero-bottom">
       <p class="hero-desc">
-        Étudiant en informatique industrielle & maintenance, passionné de code, d'embarqué, de web et de création
-        visuelle.
+        Étudiant en informatique industrielle & maintenance à l'UCAO-UUC, passionné de code, d'embarqué, de web
+        et de création visuelle.
       </p>
       <div class="hero-domains">
         <div class="hero-domain-item">— Informatique Industrielle</div>
@@ -74,36 +95,44 @@
         <p>Passionné par l'intersection entre le hardware et le software, je construis des systèmes qui fonctionnent —
           des automates industriels aux interfaces web, en passant par le code embarqué.</p>
         <p>Curieux, polyvalent et orienté résultats. Je crois que les meilleurs ingénieurs savent aussi communiquer leur
-          travail — d'où mon intérêt pour la vidéo et le design.Le tout qui qualifie ma passion.</p>
+          travail — d'où mon intérêt pour la vidéo et le design. C'est tout cela qui nourrit ma passion.</p>
       </div>
 
       <div class="about-right">
         <div class="timeline">
 
           <div class="timeline-item">
-            <div class="tl-year">2026 — Aujourd'hui</div>
-            <div class="tl-title">Informatique Industrielle & Maintenance</div>
-            <div class="tl-sub">Formation supérieure · Automatisme, réseaux industriels, maintenance, systèmes embarqués
+            <div class="tl-year">2024 — Aujourd'hui</div>
+            <div class="tl-title">Licence Informatique Industrielle & Maintenance</div>
+            <div class="tl-sub">UCAO-UUC · École de Génie Électrique et Informatique (EGEI), Cotonou · 3ᵉ année ·
+              Automatisme, réseaux industriels, maintenance, systèmes embarqués</div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-year">2026</div>
+            <div class="tl-title">Lauréat — Bitcoin MasterMinds 2026</div>
+            <div class="tl-sub">1ʳᵉ place du hackathon avec AgroTrace-BTC, plateforme agri-fintech sur Bitcoin Lightning
             </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-year">Depuis 2025</div>
+            <div class="tl-title">Organisateur Adjoint — UCAO-TECH</div>
+            <div class="tl-sub">Membre du Bureau Exécutif de l'association scientifique · Organisation d'événements,
+              communication visuelle, Olympiade de Robotique UCAO</div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="tl-year">Depuis 2025 — Autodidacte</div>
+            <div class="tl-title">Développement Web & Design</div>
+            <div class="tl-sub">HTML/CSS, JavaScript, React, Node.js, PHP/Laravel, Python/FastAPI · Montage vidéo,
+              motion design, création graphique</div>
           </div>
 
           <div class="timeline-item">
             <div class="tl-year">2023 — 2024</div>
             <div class="tl-title">Baccalauréat Série C</div>
-            <div class="tl-sub">Spécialité sciences & technologies · Mention Passable</div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="tl-year">2025 — Autodidacte</div>
-            <div class="tl-title">Développement Web & Design</div>
-            <div class="tl-sub">HTML/CSS, JavaScript, montage vidéo, création graphique · Apprentissage en continu ·
-              NodesJS · React ·Laravel,PHP ·Python </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="tl-year">En cours</div>
-            <div class="tl-title">Certifications & Projets personnels</div>
-            <div class="tl-sub">POO Python/Java, systèmes embarqués Arduino/ESP32, portfolio web</div>
+            <div class="tl-sub">Mathématiques & sciences physiques</div>
           </div>
 
         </div>
@@ -181,8 +210,10 @@
           <div class="skill-tags" style="margin-top:1rem;">
             <span class="skill-tag">Modbus</span>
             <span class="skill-tag">Profibus</span>
-            <span class="skill-tag">AMDEC</span>
             <span class="skill-tag">MQTT</span>
+            <span class="skill-tag">FreeRTOS</span>
+            <span class="skill-tag">ROS 2</span>
+            <span class="skill-tag">KiCad</span>
           </div>
         </div>
 
@@ -211,9 +242,12 @@
             </div>
           </div>
           <div class="skill-tags" style="margin-top:1rem;">
-            <span class="skill-tag">Responsive</span>
+            <span class="skill-tag">Laravel</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">FastAPI</span>
             <span class="skill-tag">REST API</span>
-            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Responsive</span>
           </div>
         </div>
 
@@ -254,6 +288,7 @@
             </div>
           </div>
           <div class="skill-tags" style="margin-top:1rem;">
+            <span class="skill-tag">AMDEC</span>
             <span class="skill-tag">MTBF / MTTR</span>
             <span class="skill-tag">Régulation PID</span>
             <span class="skill-tag">IEC 61131</span>
@@ -271,7 +306,7 @@
             <span class="skill-tag">Polyvalence</span>
             <span class="skill-tag">Travail en équipe</span>
             <span class="skill-tag">Curiosité</span>
-            <span class="skill-tag">Résolution de pb</span>
+            <span class="skill-tag">Résolution de problèmes</span>
             <span class="skill-tag">Communication</span>
             <span class="skill-tag">Adaptabilité</span>
           </div>
@@ -291,77 +326,146 @@
 
     <div class="projects-header">
       <h2>Ce que<br>j'ai construit</h2>
-      <div class="projects-filter">
-        <button class="filter-btn active" onclick="filterProjects('all', this)">Tous</button>
-        <button class="filter-btn" onclick="filterProjects('web', this)">Web</button>
-        <button class="filter-btn" onclick="filterProjects('poo', this)">POO</button>
-        <button class="filter-btn" onclick="filterProjects('emb', this)">Embarqué</button>
-        <button class="filter-btn" onclick="filterProjects('design', this)">Design</button>
+      <div class="projects-filter" role="group" aria-label="Filtrer les projets">
+        <button class="filter-btn active" type="button" onclick="filterProjects('all', this)">Tous</button>
+        <button class="filter-btn" type="button" onclick="filterProjects('emb', this)">Embarqué</button>
+        <button class="filter-btn" type="button" onclick="filterProjects('web', this)">Web</button>
+        <button class="filter-btn" type="button" onclick="filterProjects('fintech', this)">Fintech</button>
+        <button class="filter-btn" type="button" onclick="filterProjects('indus', this)">Robotique & Auto</button>
+        <button class="filter-btn" type="button" onclick="filterProjects('design', this)">Design</button>
       </div>
     </div>
 
     <div class="projects-grid" id="projectsGrid">
 
-      <div class="project-card" data-cat="web poo">
+      <article class="project-card" data-cat="fintech web">
         <div class="project-num">001</div>
-        <div class="project-title">Système de Monitoring Industriel</div>
-        <div class="project-desc">Interface web temps réel affichant les données d'un automate via Modbus TCP. Dashboard
-          interactif avec alertes et historique.</div>
+        <div class="project-badge">1ʳᵉ place — Bitcoin MasterMinds 2026</div>
+        <h3 class="project-title">AgroTrace-BTC</h3>
+        <p class="project-desc">Plateforme agri-fintech qui relie les investisseurs de la diaspora aux coopératives
+          agricoles de Malanville via le réseau Bitcoin Lightning. Les fonds sont débloqués par jalons, après
+          validation des preuves dans un tableau de bord d'administration.</p>
         <div class="project-tags">
-          <span class="project-tag tag-web">Web</span>
-          <span class="project-tag tag-poo">Python</span>
-          <span class="project-tag tag-indus">Modbus</span>
+          <span class="project-tag tag-web">Laravel 12</span>
+          <span class="project-tag tag-web">React</span>
+          <span class="project-tag tag-fintech">Lightning · LNBits</span>
         </div>
-        <div class="project-arrow">↗</div>
-      </div>
+      </article>
 
-      <div class="project-card" data-cat="emb poo">
+      <article class="project-card" data-cat="emb">
         <div class="project-num">002</div>
-        <div class="project-title">Station Météo Connectée</div>
-        <div class="project-desc">ESP32 + capteurs DHT22 et BMP280 avec envoi des données vers un serveur MQTT et
-          affichage web.</div>
+        <div class="project-badge">Projet de soutenance</div>
+        <h3 class="project-title">SmartHarvest</h3>
+        <p class="project-desc">Système hybride de récolte d'énergie : panneau photovoltaïque et générateur
+          triboélectrique (TENG) à gouttes de pluie, avec suivi 2D. Il alimente une maquette de maison intelligente
+          supervisée en IoT.</p>
         <div class="project-tags">
           <span class="project-tag tag-emb">ESP32</span>
-          <span class="project-tag tag-web">MQTT</span>
-          <span class="project-tag tag-poo">C++</span>
+          <span class="project-tag tag-emb">MQTT</span>
+          <span class="project-tag tag-indus">PV + TENG</span>
         </div>
-        <div class="project-arrow">↗</div>
-      </div>
+      </article>
 
-      <div class="project-card" data-cat="poo">
+      <article class="project-card" data-cat="fintech web">
         <div class="project-num">003</div>
-        <div class="project-title">Gestion de Stock OOP</div>
-        <div class="project-desc">Application Python orientée objet avec patterns MVC, base de données SQLite et
-          interface CLI.</div>
+        <div class="project-badge">Hackathon Dakar Bitcoin Days</div>
+        <h3 class="project-title">SATS-PI</h3>
+        <p class="project-desc">« Receive sats from the world, spend FCFA at home. » Pont entre Bitcoin Lightning et
+          le Mobile Money de la zone UEMOA pour réduire le coût des transferts de la diaspora. Rôle : Product Lead
+          (interface, design, pitch).</p>
         <div class="project-tags">
-          <span class="project-tag tag-poo">Python</span>
-          <span class="project-tag tag-poo">POO</span>
+          <span class="project-tag tag-poo">FastAPI</span>
+          <span class="project-tag tag-web">React</span>
+          <span class="project-tag tag-fintech">Lightning</span>
         </div>
-        <div class="project-arrow">↗</div>
-      </div>
+      </article>
 
-      <div class="project-card" data-cat="web design">
+      <a class="project-card" data-cat="indus emb" href="https://github.com/Es2290/QUANTUM-SQUAD-WALLBOTPAINTER"
+        target="_blank" rel="noopener">
         <div class="project-num">004</div>
-        <div class="project-title">Portfolio Web</div>
-        <div class="project-desc">Ce portfolio — HTML/CSS/JS vanilla, design system custom, animations CSS.</div>
+        <h3 class="project-title">WallBot Painter</h3>
+        <p class="project-desc">Robot grimpeur autonome qui peint les murs. Simulation sous ROS 2 et Gazebo,
+          architecture électrique à deux rails (Raspberry Pi, LiDAR, caméra RGB-D, ESP32-S3).</p>
         <div class="project-tags">
-          <span class="project-tag tag-web">HTML/CSS/JS</span>
-          <span class="project-tag tag-design">Design UI/UX</span>
+          <span class="project-tag tag-indus">ROS 2</span>
+          <span class="project-tag tag-indus">Gazebo</span>
+          <span class="project-tag tag-emb">ESP32-S3</span>
         </div>
-        <div class="project-arrow">↗</div>
-      </div>
+        <div class="project-arrow" aria-hidden="true">↗</div>
+      </a>
 
-      <div class="project-card" data-cat="design">
+      <article class="project-card" data-cat="emb">
         <div class="project-num">005</div>
-        <div class="project-title">Motion & Montage</div>
-        <div class="project-desc">Vidéos de présentation de projets tech, motion design, identité visuelle personnelle.
-        </div>
+        <h3 class="project-title">SmartPark Radar</h3>
+        <p class="project-desc">Aide au stationnement à 4 capteurs ultrasons : zones de proximité, compensation de
+          température, alerte sonore, écran OLED et interface web temps réel avec historique Firebase.</p>
         <div class="project-tags">
-          <span class="project-tag tag-design">Montage</span>
-          <span class="project-tag tag-design">Motion</span>
+          <span class="project-tag tag-emb">ESP32</span>
+          <span class="project-tag tag-emb">HC-SR04</span>
+          <span class="project-tag tag-web">Firebase</span>
         </div>
-        <div class="project-arrow">↗</div>
-      </div>
+      </article>
+
+      <article class="project-card" data-cat="web">
+        <div class="project-num">006</div>
+        <h3 class="project-title">Portail scolaire CPEG ALTIUS</h3>
+        <p class="project-desc">Plateforme complète pour un collège-lycée : inscriptions en ligne, espaces
+          administration, enseignant, élève et parent, notes, emploi du temps et bulletins PDF générés
+          automatiquement.</p>
+        <div class="project-tags">
+          <span class="project-tag tag-web">Laravel 12</span>
+          <span class="project-tag tag-web">MySQL</span>
+          <span class="project-tag tag-poo">PDF</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="emb">
+        <div class="project-num">007</div>
+        <h3 class="project-title">AquaNode</h3>
+        <p class="project-desc">Surveillance du niveau d'eau d'un réservoir par ultrasons, avec signalisation LED et
+          interface web en temps réel (WebSocket). Simulation Wokwi, schéma et PCB sous KiCad.</p>
+        <div class="project-tags">
+          <span class="project-tag tag-emb">ESP32</span>
+          <span class="project-tag tag-web">WebSocket</span>
+          <span class="project-tag tag-indus">KiCad</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="emb">
+        <div class="project-num">008</div>
+        <h3 class="project-title">Feux tricolores FSM</h3>
+        <p class="project-desc">Carrefour 4 voies sur Arduino Mega piloté par une machine à états : 12 LED
+          tricolores, afficheurs 7 segments multiplexés, capteur de luminosité et bouton piéton.</p>
+        <div class="project-tags">
+          <span class="project-tag tag-emb">Arduino Mega</span>
+          <span class="project-tag tag-poo">C/C++</span>
+          <span class="project-tag tag-emb">FSM</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="indus">
+        <div class="project-num">009</div>
+        <h3 class="project-title">Irrigation & pisciculture</h3>
+        <p class="project-desc">Programmation d'un automate Schneider TSX Micro pour un système d'irrigation avec
+          étang piscicole, bassin tampon et forage. Programme Ladder et schéma de câblage.</p>
+        <div class="project-tags">
+          <span class="project-tag tag-indus">TSX Micro</span>
+          <span class="project-tag tag-indus">Ladder</span>
+          <span class="project-tag tag-indus">IEC 61131-3</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-cat="design">
+        <div class="project-num">010</div>
+        <h3 class="project-title">Motion design & vidéo</h3>
+        <p class="project-desc">Vidéo d'annonce de la conférence du Club OHADA Bénin, vidéos et bannières animées pour
+          UCAO-TECH, teasers de l'Olympiade de Robotique UCAO, vidéo explicative de SATS-PI.</p>
+        <div class="project-tags">
+          <span class="project-tag tag-design">Motion design</span>
+          <span class="project-tag tag-design">Montage</span>
+          <span class="project-tag tag-design">Voix off IA</span>
+        </div>
+      </article>
 
     </div>
   </section>
@@ -428,7 +532,17 @@
 
       <!-- ── Colonne droite : Formulaire ── -->
       <div class="contact-right fade-up">
-        <form class="contact-form" id="contactForm" onsubmit="handleContactForm(event)">
+        <!--
+          FORMULAIRE : envoi réel via Web3Forms (gratuit).
+          1. Va sur https://web3forms.com, saisis davidbocossa23@gmail.com → tu reçois une « Access Key » par e-mail.
+          2. Remplace VOTRE_CLE_WEB3FORMS ci-dessous par cette clé.
+          Tant que la clé n'est pas mise, le formulaire ouvre la messagerie du visiteur (solution de secours).
+        -->
+        <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST"
+          onsubmit="handleContactForm(event)">
+          <input type="hidden" name="access_key" value="VOTRE_CLE_WEB3FORMS">
+          <input type="hidden" name="from_name" value="Portfolio Dav Bks">
+          <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="form-row">
             <div class="form-group">
@@ -469,7 +583,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>© 2025 — David BOCOSSA. Tous droits réservés.</p>
+    <p>© <span id="year">2026</span> — David BOCOSSA. Tous droits réservés.</p>
     <p>Conçu & développé par Dav Bks.</p>
   </footer>
   <script src="script.js" defer></script>
